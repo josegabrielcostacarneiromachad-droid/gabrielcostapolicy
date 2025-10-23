@@ -1,0 +1,14 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "A simple bar chart with embedded data.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/gabrielcostapublicpolicy/gabrielcostapublicpolicy.github.io/refs/heads/main/uk_productivity_cleaned.csv"
+  },
+  "mark": "line",
+  "title": "UK_prod",
+  "encoding": {
+    "x": {"field": "date", "type": "quantitative"},
+    "y": {"field": " value", "type": "quantitative"}
+  },
+  "config": {}
+}
